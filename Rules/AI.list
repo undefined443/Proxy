@@ -25,6 +25,8 @@ DOMAIN, apis.google.com
 DOMAIN, notebooklm.google.com
 DOMAIN, ai.google.dev
 DOMAIN, generativelanguage.googleapis.com
+DOMAIN, aicode.googleapis.com
+DOMAIN, daily-cloudcode-pa.googleapis.com
 DOMAIN-SUFFIX, clients6.google.com
 PROCESS-NAME, /Applications/Antigravity.app/
 
